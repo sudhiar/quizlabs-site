@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440">
+  <rect width="600" height="440" fill="#ffffff"/>
+  <!-- axes -->
+  <g stroke="#2d3446" stroke-width="3" fill="none">
+    <path d="M160 30 V415 H455"/>
+  </g>
+  <path d="M160 26 l-7 12 h14 z" fill="#2d3446"/>
+  <path d="M459 415 l-12 -7 v14 z" fill="#2d3446"/>
+  <!-- guide lines from peaks -->
+  <g stroke="#9aa3b5" stroke-width="1.5" stroke-dasharray="5 5">
+    <path d="M225 72 H300"/>
+    <path d="M200 190 H300"/>
+  </g>
+  <!-- uncatalysed curve -->
+  <path d="M175 308 H250 C275 308 280 72 300 72 C320 72 335 378 380 378 H440" fill="none" stroke="#c0392b" stroke-width="4"/>
+  <!-- catalysed curve -->
+  <path d="M250 308 C270 308 282 190 300 190 C318 190 335 378 380 378" fill="none" stroke="#2a8a4a" stroke-width="4" stroke-dasharray="10 7"/>
+  <!-- activation energy arrows -->
+  <g stroke="#c0392b" stroke-width="3">
+    <line x1="225" y1="300" x2="225" y2="82"/>
+  </g>
+  <path d="M225 74 l-7 12 h14 z" fill="#c0392b"/>
+  <path d="M225 306 l-7 -12 h14 z" fill="#c0392b"/>
+  <g stroke="#2a8a4a" stroke-width="3">
+    <line x1="200" y1="300" x2="200" y2="200"/>
+  </g>
+  <path d="M200 192 l-7 12 h14 z" fill="#2a8a4a"/>
+  <path d="M200 306 l-7 -12 h14 z" fill="#2a8a4a"/>
+  <!-- leaders -->
+  <g stroke="#5a6379" stroke-width="2">
+    <line x1="460" y1="70" x2="304" y2="70"/>
+    <line x1="140" y1="88" x2="225" y2="88"/>
+    <line x1="140" y1="198" x2="200" y2="198"/>
+    <line x1="140" y1="308" x2="175" y2="308"/>
+    <line x1="460" y1="378" x2="440" y2="378"/>
+  </g>
+  <g fill="#5a6379">
+    <circle cx="304" cy="70" r="4"/>
+    <circle cx="225" cy="88" r="4"/>
+    <circle cx="200" cy="198" r="4"/>
+    <circle cx="175" cy="308" r="4"/>
+    <circle cx="440" cy="378" r="4"/>
+  </g>
+</svg>

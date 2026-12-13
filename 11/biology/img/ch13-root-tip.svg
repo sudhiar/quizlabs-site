@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" width="600" height="460">
+  <rect width="600" height="460" fill="#ffffff"/>
+  <g stroke="#a0763a" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M266 45 q-40 -6 -70 -4"/>
+    <path d="M266 61 q-40 -6 -70 -4"/>
+    <path d="M266 77 q-40 -6 -70 -4"/>
+    <path d="M266 93 q-40 -6 -70 -4"/>
+    <path d="M266 109 q-40 -6 -70 -4"/>
+    <path d="M266 125 q-40 -6 -70 -4"/>
+    <path d="M266 141 q-40 -6 -70 -4"/>
+    <path d="M266 157 q-40 -6 -70 -4"/>
+  </g>
+  <path d="M264 0 V360 Q264 425 300 440 Q336 425 336 360 V0 Z" fill="#f3e2c3" stroke="#8a5a2b" stroke-width="3"/>
+  <g stroke="#c9a46b" stroke-width="1.2" fill="none">
+    <line x1="282" y1="0" x2="282" y2="370"/>
+    <line x1="300" y1="0" x2="300" y2="370"/>
+    <line x1="318" y1="0" x2="318" y2="370"/>
+    <line x1="264" y1="0" x2="336" y2="0"/>
+    <line x1="264" y1="45" x2="336" y2="45"/>
+    <line x1="264" y1="90" x2="336" y2="90"/>
+    <line x1="264" y1="135" x2="336" y2="135"/>
+    <line x1="264" y1="180" x2="336" y2="180"/>
+    <line x1="264" y1="210" x2="336" y2="210"/>
+    <line x1="264" y1="240" x2="336" y2="240"/>
+    <line x1="264" y1="270" x2="336" y2="270"/>
+    <line x1="264" y1="300" x2="336" y2="300"/>
+    <line x1="264" y1="309" x2="336" y2="309"/>
+    <line x1="264" y1="318" x2="336" y2="318"/>
+    <line x1="264" y1="327" x2="336" y2="327"/>
+    <line x1="264" y1="336" x2="336" y2="336"/>
+    <line x1="264" y1="345" x2="336" y2="345"/>
+    <line x1="264" y1="354" x2="336" y2="354"/>
+    <line x1="264" y1="363" x2="336" y2="363"/>
+  </g>
+  <rect x="265.5" y="300" width="69" height="70" fill="#d8b4e2" opacity="0.55"/>
+  <path d="M258 372 Q258 438 300 452 Q342 438 342 372 Q300 392 258 372 Z" fill="#c8e6c9" stroke="#2e7d32" stroke-width="3"/>
+  <g stroke="#2e7d32" stroke-width="1.2" fill="none"><path d="M270 395 Q300 410 330 395"/><path d="M280 418 Q300 428 320 418"/></g>
+  <g stroke="#5a6379" stroke-width="2">
+    <line x1="140" y1="74" x2="204" y2="72"/>
+    <line x1="460" y1="110" x2="318" y2="110"/>
+    <line x1="140" y1="230" x2="264" y2="230"/>
+    <line x1="460" y1="331" x2="336" y2="331"/>
+    <line x1="140" y1="405" x2="266" y2="405"/>
+  </g>
+  <g fill="#5a6379">
+    <circle cx="204" cy="72" r="4"/>
+    <circle cx="318" cy="110" r="4"/>
+    <circle cx="264" cy="230" r="4"/>
+    <circle cx="336" cy="331" r="4"/>
+    <circle cx="266" cy="405" r="4"/>
+  </g>
+</svg>

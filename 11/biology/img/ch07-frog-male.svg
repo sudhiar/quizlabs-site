@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460">
+  <rect width="600" height="460" rx="16" fill="#f4f7f0"/>
+  <!-- fat bodies -->
+  <g fill="#ffd76a" stroke="#c98100" stroke-width="2.5">
+    <path d="M248 118 C236 96 228 70 236 52 C244 70 250 92 256 114 Z"/><path d="M256 116 C252 90 252 66 262 48 C268 70 266 94 264 118 Z"/><path d="M264 118 C268 94 276 72 288 58 C288 82 280 102 270 120 Z"/>
+    <path d="M352 118 C364 96 372 70 364 52 C356 70 350 92 344 114 Z"/><path d="M344 116 C348 90 348 66 338 48 C332 70 334 94 336 118 Z"/><path d="M336 118 C332 94 324 72 312 58 C312 82 320 102 330 120 Z"/>
+  </g>
+  <!-- kidneys -->
+  <g fill="#b3474a" stroke="#7a1f22" stroke-width="3"><ellipse cx="258" cy="225" rx="22" ry="78"/><ellipse cx="342" cy="225" rx="22" ry="78"/></g>
+  <!-- testes -->
+  <g fill="#fff0b3" stroke="#c98100" stroke-width="3"><ellipse cx="258" cy="148" rx="18" ry="26"/><ellipse cx="342" cy="140" rx="18" ry="26"/></g>
+  <!-- vasa efferentia -->
+  <g stroke="#c98100" stroke-width="2"><path d="M270 165 l8 14 M264 170 l6 14 M330 158 l-8 14 M336 163 l-6 14"/></g>
+  <!-- rectum -->
+  <path d="M300 250 L300 372" stroke="#8a6d3b" stroke-width="14" stroke-linecap="round"/>
+  <!-- urinogenital ducts -->
+  <g stroke="#2f5fd0" stroke-width="5" fill="none" stroke-linecap="round"><path d="M255 300 C255 340 280 370 292 384"/><path d="M345 290 C345 336 322 368 308 384"/></g>
+  <!-- urinary bladder (two lobes) -->
+  <g fill="#cfe6ff" stroke="#2f5fd0" stroke-width="2.5"><ellipse cx="342" cy="420" rx="22" ry="14"/><ellipse cx="380" cy="420" rx="22" ry="14"/></g>
+  <path d="M322 404 L318 398" stroke="#2f5fd0" stroke-width="3"/>
+  <!-- cloaca -->
+  <ellipse cx="300" cy="392" rx="28" ry="18" fill="#e0c3a0" stroke="#8a6d3b" stroke-width="3"/>
+  <path d="M300 410 L300 432" stroke="#8a6d3b" stroke-width="4"/>
+  <g stroke="#5a6379" stroke-width="2" fill="none"><path d="M140 64 H234"/><path d="M460 138 H360"/><path d="M140 221 H236"/><path d="M460 294 H347"/><path d="M140 386 H272"/></g>
+  <g fill="#5a6379"><circle cx="234" cy="64" r="4"/><circle cx="360" cy="138" r="4"/><circle cx="236" cy="221" r="4"/><circle cx="347" cy="294" r="4"/><circle cx="272" cy="386" r="4"/></g>
+</svg>

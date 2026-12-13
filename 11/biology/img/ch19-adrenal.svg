@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" width="600" height="460">
+  <rect width="600" height="460" fill="#ffffff"/>
+  <ellipse cx="300" cy="372" rx="150" ry="72" fill="#cd6155" stroke="#922b21" stroke-width="4"/>
+  <ellipse cx="300" cy="452" rx="42" ry="30" fill="#ffffff"/>
+  <ellipse cx="300" cy="150" rx="170" ry="115" fill="#f7dc6f" stroke="#b7950b" stroke-width="4"/>
+  <ellipse cx="300" cy="150" rx="140" ry="92" fill="#f0b27a" stroke="#ca6f1e" stroke-width="2"/>
+  <ellipse cx="300" cy="150" rx="105" ry="68" fill="#e59866" stroke="#ca6f1e" stroke-width="2"/>
+  <ellipse cx="300" cy="150" rx="65" ry="42" fill="#884ea0" stroke="#5b2c6f" stroke-width="3"/>
+  <g stroke="#5a6379" stroke-width="2">
+    <line x1="140" y1="70" x2="198" y2="70"/>
+    <line x1="140" y1="170" x2="300" y2="170"/>
+    <line x1="140" y1="380" x2="230" y2="380"/>
+    <line x1="460" y1="100" x2="395" y2="100"/>
+    <line x1="460" y1="205" x2="300" y2="205"/>
+  </g>
+  <g fill="#5a6379">
+    <circle cx="198" cy="70" r="4"/>
+    <circle cx="300" cy="170" r="4"/>
+    <circle cx="230" cy="380" r="4"/>
+    <circle cx="395" cy="100" r="4"/>
+    <circle cx="300" cy="205" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <rect width="600" height="440" rx="16" fill="#f6f8ee"/>
+  <!-- grain with fruit wall + seed coat -->
+  <path d="M300 34 C384 34 426 118 416 220 C406 322 354 404 300 414 C246 404 194 322 184 220 C174 118 216 34 300 34 Z" fill="#f4dc8a" stroke="#a06a1e" stroke-width="4"/>
+  <!-- aleurone layer -->
+  <path d="M300 46 C376 46 414 122 404 220 C396 300 362 370 330 396 M270 396 C238 370 204 300 196 220 C186 122 224 46 300 46" fill="none" stroke="#e0902a" stroke-width="7"/>
+  <!-- endosperm texture -->
+  <g fill="#e9c56a" opacity=".7"><circle cx="300" cy="110" r="4"/><circle cx="340" cy="150" r="4"/><circle cx="262" cy="140" r="4"/><circle cx="370" cy="210" r="4"/><circle cx="320" cy="190" r="4"/><circle cx="240" cy="190" r="3"/><circle cx="360" cy="280" r="4"/><circle cx="290" cy="80" r="3"/></g>
+  <!-- scutellum -->
+  <ellipse cx="262" cy="290" rx="32" ry="72" fill="#f2b8a0" stroke="#b23a26" stroke-width="3"/>
+  <!-- embryo axis: coleoptile around plumule, coleorhiza around radicle -->
+  <path d="M305 236 C318 252 320 280 318 300 L292 300 C290 280 292 252 305 236 Z" fill="#bfe3a8" stroke="#2f7a3a" stroke-width="3"/>
+  <path d="M305 252 L305 296" stroke="#2f7a3a" stroke-width="3"/>
+  <rect x="298" y="300" width="14" height="30" rx="5" fill="#e9d9b8" stroke="#8a6d3b" stroke-width="2"/>
+  <path d="M292 334 C292 334 318 334 318 334 C320 360 314 384 305 392 C296 384 290 360 292 334 Z" fill="#d9c7f5" stroke="#7a5af8" stroke-width="3"/>
+  <path d="M305 340 L305 384" stroke="#7a5af8" stroke-width="3"/>
+  <g stroke="#5a6379" stroke-width="2" fill="none"><path d="M140 88 H210"/><path d="M460 97 L352 130"/><path d="M140 242 H238"/><path d="M460 246 H318"/><path d="M140 374 H296"/></g>
+  <g fill="#5a6379"><circle cx="210" cy="88" r="4"/><circle cx="352" cy="130" r="4"/><circle cx="238" cy="242" r="4"/><circle cx="318" cy="246" r="4"/><circle cx="296" cy="374" r="4"/></g>
+</svg>

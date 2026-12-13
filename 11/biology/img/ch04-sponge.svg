@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <defs><marker id="tip" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2f5fd0"/></marker></defs>
+  <rect width="600" height="440" rx="16" fill="#eef5ff"/>
+  <!-- body wall and spongocoel -->
+  <path d="M230 400 C190 330 190 170 245 70 L355 70 C410 170 410 330 370 400 Z" fill="#f2c98a" stroke="#a06a1e" stroke-width="3"/>
+  <path d="M255 385 C225 320 225 180 270 75 L330 75 C375 180 375 320 345 385 Z" fill="#cfe6ff"/>
+  <path d="M255 385 C225 320 225 180 270 75 M330 75 C375 180 375 320 345 385" fill="none" stroke="#a06a1e" stroke-width="7" stroke-dasharray="1 11" stroke-linecap="round"/>
+  <path d="M245 70 L270 75 M355 70 L330 75" stroke="#a06a1e" stroke-width="3"/>
+  <!-- ostia: canals through the wall -->
+  <g stroke="#cfe6ff" stroke-width="7" stroke-linecap="round">
+    <path d="M214 155 L244 158"/><path d="M204 207 L236 209"/><path d="M204 300 L234 295"/>
+    <path d="M386 155 L356 158"/><path d="M396 207 L364 209"/><path d="M396 300 L366 295"/>
+  </g>
+  <!-- water flow -->
+  <g stroke="#2f5fd0" stroke-width="3" fill="none" marker-end="url(#tip)">
+    <path d="M440 156 L398 156"/><path d="M446 250 L404 250"/><path d="M440 320 L398 310"/>
+    <path d="M300 330 L300 130"/><path d="M300 64 L300 22"/>
+  </g>
+  <g stroke="#5a6379" stroke-width="2" fill="none"><path d="M460 53 H334"/><path d="M140 207 H206"/><path d="M460 242 H322"/><path d="M140 352 H243"/></g>
+  <g fill="#5a6379"><circle cx="334" cy="53" r="4"/><circle cx="206" cy="207" r="4"/><circle cx="322" cy="242" r="4"/><circle cx="243" cy="352" r="4"/></g>
+  <path d="M334 53 L330 70" stroke="#5a6379" stroke-width="2" fill="none"/>
+</svg>

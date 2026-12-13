@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <rect width="600" height="440" rx="16" fill="#eaf5fb"/>
+  <path d="M0 405 Q150 395 300 408 T600 402 V440 H0 Z" fill="#d9c7a3"/>
+  <!-- fronds -->
+  <g fill="#b8862f" stroke="#7a5418" stroke-width="3" stroke-linejoin="round">
+    <path d="M300 250 C250 220 215 140 240 50 C265 120 290 180 300 250 Z"/>
+    <path d="M300 250 C280 180 285 90 305 30 C325 90 320 180 300 250 Z"/>
+    <path d="M300 250 C350 225 390 150 372 60 C345 130 320 190 300 250 Z"/>
+  </g>
+  <g stroke="#7a5418" stroke-width="1.5" fill="none" opacity=".6"><path d="M297 240 C262 190 245 130 242 70"/><path d="M302 240 C300 170 302 100 305 45"/><path d="M304 240 C340 190 362 130 370 75"/></g>
+  <!-- air bladders -->
+  <g fill="#e8c46a" stroke="#7a5418" stroke-width="3"><ellipse cx="346" cy="204" rx="10" ry="13"/><ellipse cx="258" cy="196" rx="9" ry="12"/></g>
+  <!-- stipe -->
+  <path d="M300 250 C296 290 304 330 300 388" stroke="#7a5418" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <!-- holdfast -->
+  <g stroke="#7a5418" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M300 386 C280 392 266 398 256 412"/><path d="M300 386 C292 396 284 404 280 416"/><path d="M300 386 C302 398 300 408 302 418"/>
+    <path d="M300 386 C314 396 322 404 326 416"/><path d="M300 386 C322 390 336 396 346 410"/>
+  </g>
+  <g stroke="#5a6379" stroke-width="2" fill="none"><path d="M140 110 H238"/><path d="M460 198 H356"/><path d="M140 299 H298"/><path d="M460 387 H336"/></g>
+  <g fill="#5a6379"><circle cx="238" cy="110" r="4"/><circle cx="356" cy="198" r="4"/><circle cx="298" cy="299" r="4"/><circle cx="336" cy="397" r="4"/></g>
+  <path d="M336 397 L336 387" stroke="#5a6379" stroke-width="2" fill="none"/>
+</svg>

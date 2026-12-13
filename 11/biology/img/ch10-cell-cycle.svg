@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440">
+  <rect width="600" height="440" fill="#ffffff"/>
+  <path d="M300.0 75.0 A150 150 0 0 1 375.0 95.1 L350.0 138.4 A100 100 0 0 0 300.0 125.0 Z" fill="#e74c3c" stroke="#ffffff" stroke-width="4"/>
+  <path d="M375.0 95.1 A150 150 0 0 1 326.0 372.7 L317.4 323.5 A100 100 0 0 0 350.0 138.4 Z" fill="#5dade2" stroke="#ffffff" stroke-width="4"/>
+  <path d="M326.0 372.7 A150 150 0 0 1 159.0 173.7 L206.0 190.8 A100 100 0 0 0 317.4 323.5 Z" fill="#f5b041" stroke="#ffffff" stroke-width="4"/>
+  <path d="M159.0 173.7 A150 150 0 0 1 300.0 75.0 L300.0 125.0 A100 100 0 0 0 206.0 190.8 Z" fill="#58d68d" stroke="#ffffff" stroke-width="4"/>
+  <path d="M431.8 114.4 A172 172 0 1 1 288.0 53.4" fill="none" stroke="#7d5ba6" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="300" cy="225" r="48" fill="#fdf1d8" stroke="#b5651d" stroke-width="3"/>
+  <circle cx="300" cy="225" r="18" fill="#c39bd3" stroke="#7d3c98" stroke-width="2"/>
+  <path d="M373.6 182.5 A85 85 0 0 1 354.6 290.1" fill="none" stroke="#2d3446" stroke-width="3"/>
+  <path d="M354.6 290.1 l-4 -12 l-9 8 z" fill="#2d3446"/>
+  <g stroke="#5a6379" stroke-width="2">
+    <line x1="460" y1="62" x2="332" y2="104"/>
+    <line x1="460" y1="220" x2="425" y2="225"/>
+    <line x1="460" y1="378" x2="386" y2="374"/>
+    <line x1="140" y1="132" x2="237" y2="117"/>
+    <line x1="140" y1="317" x2="204" y2="305"/>
+  </g>
+  <g fill="#5a6379">
+    <circle cx="332" cy="104" r="4"/>
+    <circle cx="425" cy="225" r="4"/>
+    <circle cx="386" cy="374" r="4"/>
+    <circle cx="237" cy="117" r="4"/>
+    <circle cx="204" cy="305" r="4"/>
+  </g>
+</svg>

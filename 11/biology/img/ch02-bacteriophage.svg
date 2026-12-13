@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <rect width="600" height="420" rx="16" fill="#f3f6fc"/>
+  <!-- head with DNA -->
+  <path d="M300 35 L360 70 L360 140 L300 175 L240 140 L240 70 Z" fill="#cfe0ff" stroke="#2f5fd0" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M300 35 L300 105 M240 70 L300 105 L360 70" stroke="#2f5fd0" stroke-width="1.5" fill="none" opacity=".5"/>
+  <path d="M270 95 q10 -16 20 0 t20 0 t20 0 M262 120 q10 -16 20 0 t20 0 t20 0 t16 0 M276 145 q10 -14 20 0 t20 0" stroke="#e5533d" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- collar, sheath, base plate -->
+  <rect x="280" y="175" width="40" height="14" rx="3" fill="#7a5af8"/>
+  <rect x="286" y="189" width="28" height="120" fill="#ffe2a8" stroke="#c98100" stroke-width="3"/>
+  <path d="M286 201h28M286 213h28M286 225h28M286 237h28M286 249h28M286 261h28M286 273h28M286 285h28M286 297h28" stroke="#c98100" stroke-width="2"/>
+  <rect x="266" y="309" width="68" height="10" rx="3" fill="#5a6379"/>
+  <!-- tail fibres -->
+  <g stroke="#1e9e6a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M272 319 L228 350 L215 396"/><path d="M290 319 L265 360 L258 400"/>
+    <path d="M310 319 L335 360 L342 400"/><path d="M328 319 L372 350 L385 396"/>
+  </g>
+  <!-- leaders -->
+  <g stroke="#5a6379" stroke-width="2" fill="none"><path d="M140 105 H246"/><path d="M318 182 H460"/><path d="M140 260 H288"/><path d="M460 370 H382"/></g>
+  <g fill="#5a6379"><circle cx="246" cy="105" r="4"/><circle cx="318" cy="182" r="4"/><circle cx="288" cy="260" r="4"/><circle cx="382" cy="370" r="4"/></g>
+</svg>
